@@ -1,0 +1,13 @@
+.big-box {
+    display:flex;
+    height: 200px;
+    background:black;
+    margin:10px;
+}
+
+.small-box {
+    height:100px;
+    width:100px;
+    background:pink;
+    margin:10px;
+}
